@@ -20,7 +20,6 @@
 - 🛠️ Independent builder focused on **local-first document infrastructure** and **on-device AI**.
 - ⚡ Obsessed with moving heavy rendering & neural inference out of server queues and directly into the browser via **Rust**, **WebAssembly**, and **WebGPU**.
 - 📦 Maintainer of [`@examslice`](https://github.com/examslice) and [`@oxpage`](https://github.com/oxpage).
-- ✍️ Writing technical deep dives on [Dev.to](https://dev.to/neatfold) · Reach me at [`ooxpage@gmail.com`](mailto:ooxpage@gmail.com).
 
 ---
 
