@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/neatfold">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1200&color=14B8A6&center=true&vCenter=true&width=640&lines=Building+local-first+engines+%26+on-device+AI;Rust+%C2%B7+WebAssembly+%C2%B7+WebGPU+%C2%B7+TypeScript;Zero-upload+software+running+right+in+your+browser" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1200&color=14B8A6&center=true&vCenter=true&width=520&lines=Indie+developer+%26+open-source+builder;Rust+%C2%B7+TypeScript+%C2%B7+WebAssembly+%C2%B7+WebGPU;Crafting+clean%2C+fast+software" alt="Typing SVG" />
   </a>
 </p>
 
@@ -38,12 +38,6 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=rust,ts,wasm,react,vue,py,vite,nodejs,tailwind,docker,linux,githubactions" alt="Tech Stack" />
 </p>
-
----
-
-### Recent Writing
-
-- 📝 [How to Split Multi-Column Exam Papers 100% Locally in the Browser with WebGPU, WASM & a 3.35 MB ONNX Grouper](https://dev.to/neatfold/how-to-split-multi-column-exam-papers-100-locally-in-the-browser-with-webgpu-wasm-a-335-mb-4hfd)
 
 ---
 
